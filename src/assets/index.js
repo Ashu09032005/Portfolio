@@ -19,10 +19,20 @@ import reactjs from "./tech/reactjs.png";
 import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
-import threejs from "./tech/threejs.svg";
+import java from "./tech/java.svg";
+import python from "./tech/python.svg";
+import mysql from "./tech/mysql.svg";
+import aws from "./tech/aws.svg";
+import flask from "./tech/flask.png";
+import express from "./tech/express.svg";
+import springboot from "./tech/springboot.svg";
+import ollama from "./tech/ollama.svg";
+import chromadb from "./tech/chromadb.svg";
+import langchain from "./tech/langchain.svg";
 
 import jurident from "./company/jurident.png";
 import radisys from "./company/radisys.jfif";
+import jio from "./company/jio.svg";
 
 
 import yelpcamp from "./yelpcamp.png";
@@ -58,9 +68,19 @@ export {
   redux,
   tailwind,
   typescript,
-  threejs,
+  java,
+  python,
+  mysql,
+  aws,
+  flask,
+  express,
+  springboot,
+  ollama,
+  chromadb,
+  langchain,
   jurident,
   radisys,
+  jio,
 
   yelpcamp,
   Chatty,
